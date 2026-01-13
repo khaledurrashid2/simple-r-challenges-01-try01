@@ -70,6 +70,77 @@
 /* ............................ for Desktop screens ............................ */
 
 
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* ---------- Banner & Hot Deals Base (Desktop) ---------- */
+.banner-section,
+.hot-deals {
+    max-width: 1920px;
+    margin: 0 auto;
+    background-color: rgba(229, 84, 115, 0.05);
+    display: flex;
+    justify-content: center;
+}
+
+/* ---------- Typography ---------- */
+.section-heading {
+    font-size: 48px;
+    font-weight: 700;
+}
+
+.section.paragraph {
+    margin: 20px 0;
+    line-height: 1.6;
+}
+
+.btn-main {
+    padding: 15px 35px;
+    background-color: #E55473;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+/* ---------- Banner Section ---------- */
+.banner-section {
+    align-items: flex-start;
+    gap: 100px;
+}
+
+.banner-text-section {
+    margin-top: 197px;
+    margin-bottom: 147px;
+    text-align: left;
+}
+
+.banner-image-section {
+    margin-top: 50px;
+    margin-bottom: 0;
+}
+
+/* ---------- Hot Deals Section ---------- */
+.hot-deals {
+    align-items: center;
+    gap: 186px;
+}
+
+.hot-deals-text-section {
+    width: 584px;
+    margin-left: 385px;
+    text-align: center;
+}
+
+.hot-deals-image-section {
+    margin-right: 429px;
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+
+
 /* banner-section */
 
 
@@ -141,10 +212,47 @@
 
 
 /* ............................ for tablet ............................ */
-@media (max-width: 1024px) {
+@media (max-width: 992px) {
 
 /* banner-section */
 
+ /* ---------- Banner Section ---------- */
+    .banner-section {
+        gap: 60px;
+        padding: 0 40px;
+        align-items: center;
+    }
+
+    .banner-text-section {
+        margin-top: 120px;
+        margin-bottom: 100px;
+    }
+
+    .banner-image-section {
+        margin-top: 30px;
+    }
+
+    .section-heading {
+        font-size: 40px;
+    }
+
+    /* ---------- Hot Deals Section ---------- */
+    .hot-deals {
+        gap: 80px;
+        padding: 80px 40px;
+    }
+
+    .hot-deals-text-section {
+        width: 100%;
+        max-width: 500px;
+        margin-left: 0;
+    }
+
+    .hot-deals-image-section {
+        margin-right: 0;
+        margin-top: 60px;
+        margin-bottom: 60px;
+    }
 
 
 /* section "our-featured-flowers" */
@@ -179,9 +287,48 @@
 }
 /* ............................ for Mobile ............................ */
 
-@media (max-width: 600px) {
+@media (max-width: 576px) {
 /* banner-section */
 
+
+    /* ---------- Banner Section ---------- */
+    .banner-section {
+        flex-direction: column;
+        align-items: center;
+        gap: 40px;
+        padding: 60px 20px;
+        text-align: center;
+    }
+
+    .banner-text-section {
+        margin: 0;
+        text-align: center;
+    }
+
+    .banner-image-section {
+        margin: 0;
+    }
+
+    .section-heading {
+        font-size: 32px;
+    }
+
+    /* ---------- Hot Deals Section ---------- */
+    .hot-deals {
+        flex-direction: column;
+        align-items: center;
+        gap: 40px;
+        padding: 60px 20px;
+    }
+
+    .hot-deals-text-section {
+        width: 100%;
+        margin: 0;
+    }
+
+    .hot-deals-image-section {
+        margin: 0;
+    }
 
 
 /* section "our-featured-flowers" */
