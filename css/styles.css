@@ -1,5 +1,219 @@
 * {
     margin: 0;
     padding: 0;
-    background-color: teal;
+}
+
+/* Lato Google Font related styles */
+
+.lato-thin {
+  font-family: "Lato", sans-serif;
+  font-weight: 100;
+  font-style: normal;
+}
+
+.lato-light {
+  font-family: "Lato", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.lato-regular {
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.lato-bold {
+  font-family: "Lato", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.lato-black {
+  font-family: "Lato", sans-serif;
+  font-weight: 900;
+  font-style: normal;
+}
+
+.lato-thin-italic {
+  font-family: "Lato", sans-serif;
+  font-weight: 100;
+  font-style: italic;
+}
+
+.lato-light-italic {
+  font-family: "Lato", sans-serif;
+  font-weight: 300;
+  font-style: italic;
+}
+
+.lato-regular-italic {
+  font-family: "Lato", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.lato-bold-italic {
+  font-family: "Lato", sans-serif;
+  font-weight: 700;
+  font-style: italic;
+}
+
+.lato-black-italic {
+  font-family: "Lato", sans-serif;
+  font-weight: 900;
+  font-style: italic;
+}
+/* ----------end Lato Fonts --------- */
+
+
+/* ............................ for Desktop screens ............................ */
+
+
+/* banner-section */
+
+
+
+/* section "our-featured-flowers" */
+
+        
+
+/* section "hot-deals" */
+
+/* section "instagram" */
+/* Section wrapper */
+.instagram {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 80px 20px;
+}
+
+/* Inner container */
+.instagram-items {
+    width: 100%;
+}
+
+/* Heading & paragraph */
+.section-heading,
+.section-paragraph {
+    max-width: 594px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+
+.section-heading {
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.section-paragraph {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 48px;
+}
+
+/* Images container */
+.instagram-images {
+    max-width: 1440px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px; /* spacing BETWEEN images only */
+}
+
+/* Images */
+.instagram-images img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+       
+
+/* section "get-the-deal" */
+       
+
+
+/* footer */
+
+
+
+/* ............................ for tablet ............................ */
+@media (max-width: 1024px) {
+
+/* banner-section */
+
+
+
+/* section "our-featured-flowers" */
+
+        
+
+/* section "hot-deals" */
+
+/* section "instagram" */
+
+    .section-heading {
+        font-size: 30px;
+    }
+
+    .section-paragraph {
+        font-size: 15px;
+    }
+
+    .instagram-images {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+       
+
+/* section "get-the-deal" */
+       
+
+
+/* footer */
+
+}
+/* ............................ for Mobile ............................ */
+
+@media (max-width: 600px) {
+/* banner-section */
+
+
+
+/* section "our-featured-flowers" */
+
+        
+
+/* section "hot-deals" */
+
+/* section "instagram" */
+
+    .instagram {
+        padding: 60px 16px;
+    }
+
+    .section-heading {
+        font-size: 26px;
+    }
+
+    .section-paragraph {
+        font-size: 14px;
+        margin-bottom: 32px;
+    }
+
+    .instagram-images {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+   
+
+/* section "get-the-deal" */
+       
+
+
+/* footer */
 }
